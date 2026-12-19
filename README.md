@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Sarfaraj Khan 👋
 
-<!--
-**sarfaraj-khan/sarfaraj-khan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer & HVAC Technician** based in **Balasore, Odisha, India**.
 
-Here are some ideas to get you started:
+I build practical web apps and business websites, and I work as an HVAC Technician & Web Developer at **Khan Refrigeration BLS** (since January 2019).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+- **[Secure Talk](https://secure-talk.42web.io)** — Private real-time messaging & calling web app with AES-encrypted messages, PIN-locked privacy blur, voice/video calling (WebRTC), and real-time messaging (Pusher).
+- **[Khan Refrigeration BLS](https://khan-refrigeration.in)** — Official business website for AC, refrigerator, washing machine, electrical & Aquaguard services in Balasore, with AMC plans and bill tracking.
+- **[FF Tournament B.L.S](https://ff-tournament-bls.gamer.gd/)** — Android app & tournament platform for Free Fire players in Balasore, with custom-room tournaments, registrations, leaderboards and match updates. Published as `com.ff.turnament.bls` since 2020.
+- **[Portfolio](https://sarfaraj-portfolio.page.gd/)** — My portfolio website with my work and background.
+
+## 🛠️ Tech I Work With
+
+- **Frontend:** HTML5, CSS3, JavaScript, Tailwind CSS
+- **Backend:** PHP, MySQL
+- **Real-time & Media:** Pusher, WebRTC, Cloudinary
+- **Also exploring:** Android WebView apps (Kotlin / Java)
+
+## ❄️ Beyond Code
+
+HVAC technician by profession — AC repair, installation & servicing, refrigeration, and home appliance care in Balasore, Odisha.
+
+## 🎮 Gaming & Esports
+
+Gaming is my passion. I run **[Balasore Esports](https://youtube.com/@balasore_esports)** — a Free Fire tournament community from Balasore, Odisha. We host solo, duo and squad custom-room tournaments, live streams, and learning tournaments for local players through the FF Tournament B.L.S app.
+
+## 📫 Find Me
+
+- 🌐 Portfolio: https://sarfaraj-portfolio.page.gd/
+- 💼 Business: https://khan-refrigeration.in
+- 📸 Instagram: [@sorrow_moon__](https://www.instagram.com/sorrow_moon__/)
+- 🎮 YouTube: [Balasore Esports](https://youtube.com/@balasore_esports)
+- 🏆 Esports Instagram: [@balasore_esports](https://www.instagram.com/balasore_esports/)
