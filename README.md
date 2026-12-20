@@ -31,6 +31,7 @@ Gaming is my passion. I run **[Balasore Esports](https://youtube.com/@balasore_e
 
 - 🌐 Portfolio: https://sarfaraj-portfolio.page.gd/
 - 💼 Business: https://khan-refrigeration.in
+- 🔁 Business (backup subdomain): https://khan-refrigeration.is-best.net
 - 📸 Instagram: [@sorrow_moon__](https://www.instagram.com/sorrow_moon__/)
 - 🎮 YouTube: [Balasore Esports](https://youtube.com/@balasore_esports)
 - 🏆 Esports Instagram: [@balasore_esports](https://www.instagram.com/balasore_esports/)
