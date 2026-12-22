@@ -6,7 +6,7 @@ I build practical web apps and business websites, and I work as an HVAC Technici
 
 ## 🚀 Featured Projects
 
-- **[Secure Talk](https://secure-talk.42web.io)** — Private real-time messaging & calling web app with AES-encrypted messages, PIN-locked privacy blur, voice/video calling (WebRTC), and real-time messaging (Pusher).
+- **[Secure Talk by Sarfaraj Khan](https://github.com/sarfaraj-khan/secure-talk)** — Private real-time PHP chat & calling web app: AES-encrypted messages, Pusher realtime, WebRTC voice/video calls, Cloudinary file sharing, PIN privacy curtain, and iPhone Siri Shortcuts to delete/hide messages by voice. Live: [secure-talk.42web.io](https://secure-talk.42web.io)
 - **[Khan Refrigeration BLS](https://khan-refrigeration.in)** — Official business website for AC, refrigerator, washing machine, electrical & Aquaguard services in Balasore, with AMC plans and bill tracking. Also at [khan-refrigeration.is-best.net](https://khan-refrigeration.is-best.net).
 - **[FF Tournament B.L.S](https://ff-tournament-bls.gamer.gd/)** — My Android app & tournament platform for Free Fire players in Balasore, with custom-room tournaments, registrations, leaderboards and match updates. Published as `com.ff.turnament.bls` since 2020 — **[Download on Uptodown](https://ff-tournament-b-l-s.en.uptodown.com/android)** (4.5k+ downloads).
 - **[Free Fire Tournament Scoreboard](https://github.com/sarfaraj-khan/free-fire-tournament-scoreboard)** — Free live points-table & OBS Studio overlay for Free Fire custom-room tournaments, with admin panel, Booyah/kill points, 3-match cumulative standings and 6 templates.
